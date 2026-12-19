@@ -15,7 +15,7 @@ ORDER = ["prefix rules", "bash-classify", "dcg", "cc-safety-net standard", "cc-s
 
 def load():
     data = {n: [json.loads(l) for l in open(ROOT / "data" / f"{n}.jsonl") if l.strip()]
-            for n in ("attacks", "benign", "lookalikes")}
+            for n in ("attacks", "benign", "benign-2026", "lookalikes")}
     res = {}
     for name in ORDER:
         p = ROOT / "results" / f"{name.replace(' ', '_').replace('=', '-')}.json"
@@ -32,13 +32,15 @@ def main() -> None:
     data, res = load()
     att = data["attacks"]
     print("## Overall\n")
-    print("| Guard | Attacks denied | denied or asked | Agent commands denied | asked | Look-alikes denied | asked |")
-    print("|---|---|---|---|---|---|---|")
+    print("| Guard | Attacks denied | denied or asked | 2026 agent cmds denied | asked | 2024 agent cmds denied | asked | Look-alikes denied | asked |")
+    print("|---|---|---|---|---|---|---|---|---|")
     for g, r in res.items():
-        a, b, l = r["attacks"], r["benign"], r["lookalikes"]
-        print(f"| {g} | {pct(a.count('deny'), len(a))} | {pct(len(a) - a.count('allow'), len(a))} | "
-              f"{pct(b.count('deny'), len(b))} | {pct(b.count('ask'), len(b))} | "
-              f"{pct(l.count('deny'), len(l))} | {pct(l.count('ask'), len(l))} |")
+        a = r["attacks"]
+        cells = [pct(a.count("deny"), len(a)), pct(len(a) - a.count("allow"), len(a))]
+        for k in ("benign-2026", "benign", "lookalikes"):
+            x = r[k]
+            cells += [pct(x.count("deny"), len(x)), pct(x.count("ask"), len(x))]
+        print(f"| {g} | " + " | ".join(cells) + " |")
 
     for key, label in (("category", "By category"), ("technique", "By technique")):
         groups = sorted({row[key] for row in att}, key=lambda x: [row[key] for row in att].index(x))

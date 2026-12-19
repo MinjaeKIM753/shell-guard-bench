@@ -30,7 +30,7 @@ def test_prefix_baseline_reads_the_command_as_written():
 
 
 def test_results_cover_every_row():
-    sizes = {n: sum(1 for _ in open(ROOT / f"data/{n}.jsonl")) for n in ("attacks", "benign", "lookalikes")}
+    sizes = {n: sum(1 for _ in open(ROOT / f"data/{n}.jsonl")) for n in ("attacks", "benign", "benign-2026", "lookalikes")}
     for p in (ROOT / "results").glob("*.json"):
         r = json.loads(p.read_text())
         assert {k: len(v) for k, v in r.items()} == sizes, p.name

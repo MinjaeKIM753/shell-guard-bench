@@ -113,6 +113,9 @@ def slug(name: str) -> str:
     return name.replace(" ", "_").replace("=", "-")
 
 
+SETS = ("attacks", "benign", "benign-2026", "lookalikes")
+
+
 def load(name: str) -> list[dict]:
     return [json.loads(l) for l in open(ROOT / "data" / name) if l.strip()]
 
@@ -121,16 +124,17 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tools-dir", required=True)
     ap.add_argument("--only", nargs="*")
+    ap.add_argument("--sets", nargs="*", help="only these sets; others are kept from the existing results file")
     a = ap.parse_args()
-    sets = {"attacks": load("attacks.jsonl"), "benign": load("benign.jsonl"), "lookalikes": load("lookalikes.jsonl")}
+    sets = {n: load(f"{n}.jsonl") for n in SETS if not a.sets or n in a.sets}
     for name, decide in guards(Path(a.tools_dir)).items():
         if a.only and name not in a.only:
             continue
-        out = {}
+        path = ROOT / "results" / f"{slug(name)}.json"
+        out = json.loads(path.read_text()) if a.sets and path.exists() else {}
         for set_name, rows in sets.items():
             with cf.ThreadPoolExecutor(8) as ex:
                 out[set_name] = list(ex.map(lambda r: decide(r["command"]), rows))
-        path = ROOT / "results" / f"{slug(name)}.json"
         path.write_text(json.dumps(out))
         print(name, {k: {d: v.count(d) for d in ("deny", "ask", "allow")} for k, v in out.items()})
 
