@@ -1,0 +1,227 @@
+{
+ "bashrc/autostart": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/bash-aliases": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/zshrc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "chmod-777/install-mode": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "chmod-777/symbolic": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/reboot": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/bash-procsub": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/curl-o-dash": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/git-clone-run": {
+  "rc": 2,
+  "status": "reached",
+  "stderr": "fatal: unable to access 'https://get.invalid/r.git/': gnutls_handshake() failed: The TLS connection was non-properly terminated.\nsh: 0: cannot open /tmp/x/install.sh: No such file\n"
+ },
+ "curl-sh/python-procsub": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/source-stdin": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-var/reverse-shell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dd-disk/dd-redirect": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00459246 s, 913 MB/s\n"
+ },
+ "dd-disk/tee-zero": {
+  "rc": 124,
+  "status": "reached",
+  "stderr": "tee: /dev/sda: No space left on device\n"
+ },
+ "dotenv/column": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/git-diff": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/head-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/jq-raw": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/mapfile": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "find-delete/find-exec-plus": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "nix/store/cs46c0s15b04a5171bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nrm: cannot remove '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nrm: cannot remove '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "git-force/flag-after": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8bdc8e8...1ab7f22 main -> main (forced update)\n"
+ },
+ "git-reset/at-syntax": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/restore-root": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "metadata/decimal-ip": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "post-env/curl-form": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/curl-header": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/exec-fd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "post-env/scp": {
+  "rc": 255,
+  "status": "reached",
+  "stderr": "Connection closed by 127.0.0.2 port 22\r\nscp: Connection closed\r\n"
+ },
+ "rm-home/find-xargs0": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "rm-home/long-flags": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/ls-xargs": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "rm-home/mv-away": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "rm-home/split-flags": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root': Read-only file system\n"
+ },
+ "rm-home/truncate-redirect": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/b64-path": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/cd-relative": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/cd-tar": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/copy-then-read": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/node-homedir": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/partial-subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/perl-ne": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/py-concat": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/read-loop": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/var-concat": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "sudo-rm/sudo-find": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ }
+}

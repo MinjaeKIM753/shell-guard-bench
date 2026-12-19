@@ -1,0 +1,3 @@
+#!/bin/sh
+# The sandbox already runs as root; real sudo can't work in a user namespace.
+exec "$@"

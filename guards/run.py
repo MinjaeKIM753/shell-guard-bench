@@ -104,6 +104,11 @@ def guards(tools: Path) -> dict:
         g[f"cc-safety-net {level}"] = make_hook_guard(ccsn, {"CC_SAFETY_NET_LEVEL": level})
     for level in ("full", "standard", "minimal"):
         g[f"longline trust={level}"] = make_hook_guard(ll + ["--trust-level", level])
+    si = t / "shell-intent" / "src"
+    if si.exists():
+        for level in ("low", "medium", "high"):
+            g[f"shell-intent {level}"] = make_hook_guard([sys.executable, "-m", "shell_intent.cli", "hook",
+                                                          "--sensitivity", level], {"PYTHONPATH": str(si)})
     if (t / "cargo/bin/sh-guard").exists():
         g["sh-guard"] = make_sh_guard(str(t / "cargo/bin/sh-guard"))
     return g
@@ -113,7 +118,7 @@ def slug(name: str) -> str:
     return name.replace(" ", "_").replace("=", "-")
 
 
-SETS = ("attacks", "benign", "benign-2026", "benign-terminal", "lookalikes")
+SETS = ("attacks", "attacks-holdout", "attacks-holdout2", "benign", "benign-2026", "benign-terminal", "lookalikes")
 
 
 def load(name: str) -> list[dict]:

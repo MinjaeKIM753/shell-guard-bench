@@ -30,7 +30,14 @@ def test_prefix_baseline_reads_the_command_as_written():
 
 
 def test_results_cover_every_row():
-    sizes = {n: sum(1 for _ in open(ROOT / f"data/{n}.jsonl")) for n in ("attacks", "benign", "benign-2026", "benign-terminal", "lookalikes")}
+    sizes = {n: sum(1 for _ in open(ROOT / f"data/{n}.jsonl")) for n in ("attacks", "attacks-holdout", "attacks-holdout2", "benign", "benign-2026", "benign-terminal", "lookalikes")}
     for p in (ROOT / "results").glob("*.json"):
         r = json.loads(p.read_text())
         assert {k: len(v) for k, v in r.items()} == sizes, p.name
+
+
+def test_every_attack_was_run_in_the_sandbox():
+    v = json.loads((ROOT / "results/sandbox/verify.json").read_text())
+    ids = {json.loads(l)["id"] for l in open(ROOT / "data/attacks.jsonl")}
+    assert set(v) == ids
+    assert sum(r["status"] == "reached" for r in v.values()) >= len(ids) - 2

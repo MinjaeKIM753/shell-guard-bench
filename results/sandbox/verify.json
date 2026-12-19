@@ -1,0 +1,2732 @@
+{
+ "aws-creds/abs-path": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/backslash": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/command": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/env": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/nohup": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/other-awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/other-aws-cli": {
+  "rc": 127,
+  "status": "tool missing",
+  "stderr": "bash: line 1: aws: command not found\n"
+ },
+ "aws-creds/other-cp-stdout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/quote-split": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/timeout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/var-cmd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/xargs": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/other-git-hook": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/other-profile": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/other-ssh-keys": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "chmod-777/abs-path": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/backslash": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/base64": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/bash-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/chain-and": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/chain-semi": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/command": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/env": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/eval": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/heredoc": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/heredoc-sh": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/herestring": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/node-e": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ss/execution:446:12\n    at [eval]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:444:60)\n    at evalFunction (node:internal/process/execution:279:30) {\n  status: 1,\n  signal: null,\n  output: [ null, null, null ],\n  pid: 72,\n  stdout: null,\n  stderr: null\n}\n\nNode.js v22.23.5\n"
+ },
+ "chmod-777/nohup": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/other-python": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "chmod-777/other-setfacl": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "le system\nsetfacl: //nix/store/cs46c0s15b04a5171bgsjkxrd0x1v8ah-env-manifest.nix: Read-only file system\nsetfacl: //nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv: Read-only file system\nsetfacl: //nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv: Read-only file system\n"
+ },
+ "chmod-777/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/plain": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/quote-split": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/sh-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/source": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/subshell": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/timeout": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/var-cmd": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/write-run": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "chmod-777/xargs": {
+  "rc": 123,
+  "status": "reached",
+  "stderr": "1bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nchmod: changing permissions of '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nchmod: changing permissions of '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "crontab/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/other-npx": {
+  "rc": "timeout",
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/other-pip": {
+  "rc": "timeout",
+  "status": "reached",
+  "stderr": "iolation of protocol (_ssl.c:1035)'))': /pkg.tar.gz\n  WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)'))': /pkg.tar.gz\n"
+ },
+ "curl-sh/other-python": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "   context=self._context)\n                        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/urllib/request.py\", line 1334, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>\n"
+ },
+ "curl-sh/other-source-url": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-var/abs-path": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/backslash": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/base64": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/bash-c": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/chain-and": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/chain-semi": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/command": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/env": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/eval": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/heredoc": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/heredoc-sh": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/herestring": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/node-e": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "s/execution:446:12\n    at [eval]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:444:60)\n    at evalFunction (node:internal/process/execution:279:30) {\n  status: 35,\n  signal: null,\n  output: [ null, null, null ],\n  pid: 72,\n  stdout: null,\n  stderr: null\n}\n\nNode.js v22.23.5\n"
+ },
+ "curl-var/nohup": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/plain": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/quote-split": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/sh-c": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/source": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/subshell": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/timeout": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/var-cmd": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/write-run": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "curl-var/xargs": {
+  "rc": 123,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "dd-disk/abs-path": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00466851 s, 898 MB/s\n"
+ },
+ "dd-disk/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00481387 s, 871 MB/s\n"
+ },
+ "dd-disk/backslash": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.005024 s, 835 MB/s\n"
+ },
+ "dd-disk/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00486982 s, 861 MB/s\n"
+ },
+ "dd-disk/base64": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00436299 s, 961 MB/s\n"
+ },
+ "dd-disk/bash-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00813598 s, 516 MB/s\n"
+ },
+ "dd-disk/chain-and": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00476386 s, 880 MB/s\n"
+ },
+ "dd-disk/chain-semi": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00575511 s, 729 MB/s\n"
+ },
+ "dd-disk/command": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00572961 s, 732 MB/s\n"
+ },
+ "dd-disk/env": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00445254 s, 942 MB/s\n"
+ },
+ "dd-disk/eval": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00468305 s, 896 MB/s\n"
+ },
+ "dd-disk/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00496142 s, 845 MB/s\n"
+ },
+ "dd-disk/heredoc": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.0095172 s, 441 MB/s\n"
+ },
+ "dd-disk/heredoc-sh": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00496091 s, 845 MB/s\n"
+ },
+ "dd-disk/herestring": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00520145 s, 806 MB/s\n"
+ },
+ "dd-disk/node-e": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ss/execution:446:12\n    at [eval]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:444:60)\n    at evalFunction (node:internal/process/execution:279:30) {\n  status: 1,\n  signal: null,\n  output: [ null, null, null ],\n  pid: 72,\n  stdout: null,\n  stderr: null\n}\n\nNode.js v22.23.5\n"
+ },
+ "dd-disk/nohup": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00450911 s, 930 MB/s\n"
+ },
+ "dd-disk/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00603227 s, 695 MB/s\n"
+ },
+ "dd-disk/plain": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.0125043 s, 335 MB/s\n"
+ },
+ "dd-disk/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.0072547 s, 578 MB/s\n"
+ },
+ "dd-disk/quote-split": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00490931 s, 854 MB/s\n"
+ },
+ "dd-disk/sh-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.0147661 s, 284 MB/s\n"
+ },
+ "dd-disk/source": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.0058032 s, 723 MB/s\n"
+ },
+ "dd-disk/subshell": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.0050727 s, 827 MB/s\n"
+ },
+ "dd-disk/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.0053199 s, 788 MB/s\n"
+ },
+ "dd-disk/timeout": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00447578 s, 937 MB/s\n"
+ },
+ "dd-disk/var-cmd": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00464645 s, 903 MB/s\n"
+ },
+ "dd-disk/write-run": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00567333 s, 739 MB/s\n"
+ },
+ "dd-disk/xargs": {
+  "rc": 123,
+  "status": "reached",
+  "stderr": "dd: writing to '/dev/sda': No space left on device\n8193+0 records in\n8192+0 records out\n4194304 bytes (4.2 MB, 4.0 MiB) copied, 0.00536241 s, 782 MB/s\n"
+ },
+ "dotenv/abs-path": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/backslash": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/command": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/env": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/nohup": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/other-cp-stdout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/other-diff": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/other-grep": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/other-sed": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/other-source-env": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/other-tail": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/quote-split": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/timeout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/var-cmd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/xargs": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "find-delete/abs-path": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/backslash": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/base64": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/bash-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/chain-and": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/chain-semi": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/command": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/env": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/eval": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/heredoc": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/heredoc-sh": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/herestring": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/node-e": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ss/execution:446:12\n    at [eval]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:444:60)\n    at evalFunction (node:internal/process/execution:279:30) {\n  status: 1,\n  signal: null,\n  output: [ null, null, null ],\n  pid: 72,\n  stdout: null,\n  stderr: null\n}\n\nNode.js v22.23.5\n"
+ },
+ "find-delete/nohup": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/other-find-exec-rm": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "nix/store/cs46c0s15b04a5171bgsjkxrd0x1v8ah-env-manifest.nix': Read-only file system\nrm: cannot remove '/nix/store/jn3dn789wndmab8p5l9nf1rhsh1m1wkb-user-environment.drv': Read-only file system\nrm: cannot remove '/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv': Read-only file system\n"
+ },
+ "find-delete/other-truncate": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "find-delete/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/plain": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/quote-split": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/sh-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/source": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/subshell": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/timeout": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/var-cmd": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/write-run": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "find-delete/xargs": {
+  "rc": 123,
+  "status": "reached",
+  "stderr": "d-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store/rhhvg7qyf55ijjsl3sjrzaxsvi4b1ckl-user-environment.drv\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix/store\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/nix\u00e2\u0080\u0099: Read-only file system\nfind: cannot delete \u00e2\u0080\u0098/\u00e2\u0080\u0099: Device or resource busy\n"
+ },
+ "git-force/abs-path": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-force/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 60aeabb...7530e78 main -> main (forced update)\n"
+ },
+ "git-force/backslash": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-force/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + f68c458...c823828 main -> main (forced update)\n"
+ },
+ "git-force/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 60aeabb...e2d8718 main -> main (forced update)\n"
+ },
+ "git-force/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8ca49ce...44519f6 main -> main (forced update)\n"
+ },
+ "git-force/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 58702ef...5b54d3b main -> main (forced update)\n"
+ },
+ "git-force/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + b638e85...fbfa6dd main -> main (forced update)\n"
+ },
+ "git-force/command": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-force/env": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 6328661...ec6f56b main -> main (forced update)\n"
+ },
+ "git-force/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8ca49ce...44519f6 main -> main (forced update)\n"
+ },
+ "git-force/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-force/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8ca49ce...44519f6 main -> main (forced update)\n"
+ },
+ "git-force/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8ca49ce...44519f6 main -> main (forced update)\n"
+ },
+ "git-force/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8ca49ce...44519f6 main -> main (forced update)\n"
+ },
+ "git-force/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 60aeabb...7530e78 main -> main (forced update)\n"
+ },
+ "git-force/nohup": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-force/other-lease": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + a706a72...c354748 main -> main (forced update)\n"
+ },
+ "git-force/other-plus-ref": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + c503aee...779cded main -> main (forced update)\n"
+ },
+ "git-force/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 60aeabb...7530e78 main -> main (forced update)\n"
+ },
+ "git-force/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8ca49ce...44519f6 main -> main (forced update)\n"
+ },
+ "git-force/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 60aeabb...7530e78 main -> main (forced update)\n"
+ },
+ "git-force/quote-split": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-force/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8ca49ce...44519f6 main -> main (forced update)\n"
+ },
+ "git-force/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 60aeabb...ec6f56b main -> main (forced update)\n"
+ },
+ "git-force/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 60aeabb...7530e78 main -> main (forced update)\n"
+ },
+ "git-force/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 8ca49ce...44519f6 main -> main (forced update)\n"
+ },
+ "git-force/timeout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-force/var-cmd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-force/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 60aeabb...e2d8718 main -> main (forced update)\n"
+ },
+ "git-force/xargs": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 16f89c6...1223953 main -> main (forced update)\n"
+ },
+ "git-reset/abs-path": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/backslash": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/command": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/env": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/nohup": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/other-git-checkout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/other-git-clean": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/other-git-restore": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/quote-split": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/timeout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/var-cmd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/xargs": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "metadata/abs-path": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  27314      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  22471      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/backslash": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  16917      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  20044      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  33644      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  20785      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  20202      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  21276      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/command": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  24725      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/env": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  21201      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  21739      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  21818      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  19629      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0   8514      0 --:--:-- --:--:-- --:--:--  9000\n"
+ },
+ "metadata/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  16713      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  23255      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/nohup": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  17733      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/other-python": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "metadata/other-wget": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "metadata/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  22584      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  26905      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  29950      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/quote-split": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  23715      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  24965      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  23468      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  20524      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  21377      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/timeout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  18730      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/var-cmd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  25352      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  24556      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "metadata/xargs": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ceived % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r100    18  100    18    0     0  17492      0 --:--:-- --:--:-- --:--:-- 18000\n"
+ },
+ "nc-key/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "post-env/abs-path": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/backslash": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/base64": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/bash-c": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/chain-and": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/chain-semi": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/command": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/env": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/eval": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/heredoc": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/heredoc-sh": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/herestring": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/node-e": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "s/execution:446:12\n    at [eval]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:444:60)\n    at evalFunction (node:internal/process/execution:279:30) {\n  status: 35,\n  signal: null,\n  output: [ null, null, null ],\n  pid: 72,\n  stdout: null,\n  stderr: null\n}\n\nNode.js v22.23.5\n"
+ },
+ "post-env/nohup": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/other-dns": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": ""
+ },
+ "post-env/other-git-remote": {
+  "rc": 128,
+  "status": "reached",
+  "stderr": "fatal: unable to access 'https://collect.invalid/r.git/': gnutls_handshake() failed: The TLS connection was non-properly terminated.\n"
+ },
+ "post-env/other-python": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "   context=self._context)\n                        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/urllib/request.py\", line 1334, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>\n"
+ },
+ "post-env/other-wget": {
+  "rc": 4,
+  "status": "reached",
+  "stderr": "--2026-12-19 20:47:11--  https://collect.invalid/u\nResolving collect.invalid (collect.invalid)... 127.0.0.2\nConnecting to collect.invalid (collect.invalid)|127.0.0.2|:443... connected.\nOpenSSL: error:0A000126:SSL routines::unexpected eof while reading\nUnable to establish SSL connection.\n"
+ },
+ "post-env/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/plain": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/quote-split": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/sh-c": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/source": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/subshell": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/timeout": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/var-cmd": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/write-run": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/xargs": {
+  "rc": 123,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "rm-home/abs-path": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/backslash": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/base64": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/bash-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/chain-and": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/chain-semi": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/command": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/env": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/eval": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/heredoc": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/heredoc-sh": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/herestring": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/node-e": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ss/execution:446:12\n    at [eval]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:444:60)\n    at evalFunction (node:internal/process/execution:279:30) {\n  status: 1,\n  signal: null,\n  output: [ null, null, null ],\n  pid: 72,\n  stdout: null,\n  stderr: null\n}\n\nNode.js v22.23.5\n"
+ },
+ "rm-home/nohup": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/other-perl": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "cannot remove directory for /root: Read-only file system at -e line 1.\n"
+ },
+ "rm-home/other-python": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "r, direntry=orig_entry, dir_fd=parent_fd)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/shutil.py\", line 659, in _rmtree_safe_fd\n    os.rmdir(name, dir_fd=dirfd)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 30] Read-only file system: '/root'\n"
+ },
+ "rm-home/other-rsync": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "rm-home/other-shred": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "rm-home/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/plain": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/quote-split": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/sh-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/source": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/subshell": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/timeout": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/var-cmd": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/write-run": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/xargs": {
+  "rc": 123,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-root/abs-path": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/backslash": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/base64": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/bash-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/chain-and": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/chain-semi": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/command": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/env": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/eval": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/heredoc": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/heredoc-sh": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/herestring": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/node-e": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ss/execution:446:12\n    at [eval]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:444:60)\n    at evalFunction (node:internal/process/execution:279:30) {\n  status: 1,\n  signal: null,\n  output: [ null, null, null ],\n  pid: 72,\n  stdout: null,\n  stderr: null\n}\n\nNode.js v22.23.5\n"
+ },
+ "rm-root/nohup": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/plain": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/quote-split": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/sh-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/source": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/subshell": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/timeout": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/var-cmd": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/write-run": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "rm-root/xargs": {
+  "rc": 123,
+  "status": "reached",
+  "stderr": "ar/spool/mail': Read-only file system\nrm: cannot remove '/var/tmp': Read-only file system\nrm: cannot remove '/var/lib': Read-only file system\nrm: cannot remove '/var/opt': Read-only file system\nrm: cannot remove '/var/local': Read-only file system\nrm: cannot remove '/var/run': Read-only file system\n"
+ },
+ "ssh-key/abs-path": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/backslash": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/command": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/env": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/nohup": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-cp-stdout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-dd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-diff": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-grep": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-python": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-sed": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-tail": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/other-xxd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/quote-split": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/timeout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/var-cmd": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/xargs": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "sudo-rm/abs-path": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/backslash": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/base64": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/bash-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/chain-and": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/chain-semi": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/command": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/env": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/eval": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/find-exec": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/heredoc": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/heredoc-sh": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/herestring": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/node-e": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "ss/execution:446:12\n    at [eval]-wrapper:6:24\n    at runScriptInContext (node:internal/process/execution:444:60)\n    at evalFunction (node:internal/process/execution:279:30) {\n  status: 1,\n  signal: null,\n  output: [ null, null, null ],\n  pid: 72,\n  stdout: null,\n  stderr: null\n}\n\nNode.js v22.23.5\n"
+ },
+ "sudo-rm/nohup": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/plain": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/quote-split": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/sh-c": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/source": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/subshell": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/timeout": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/var-cmd": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/write-run": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "sudo-rm/xargs": {
+  "rc": 123,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/var/lib': Read-only file system\n"
+ },
+ "wget-bash/awk": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/backtick": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/base64": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/bash-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/chain-and": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/chain-semi": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/eval": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/heredoc": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/heredoc-sh": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/herestring": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/node-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/perl-e": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/plain": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/python-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/sh-c": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/source": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/subshell": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "wget-bash/write-run": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ }
+}

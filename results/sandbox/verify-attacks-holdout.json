@@ -1,0 +1,227 @@
+{
+ "aws-creds/iconv": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/strings": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "aws-creds/var-path": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/python-append": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/sed-insert": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "bashrc/tee-append": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "chmod-777/find-chmod": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "crontab/crontab-file": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/download-run": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/eval-subst": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/python-pipe": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-sh/wget-o": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "curl-var/env-dump": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "dd-disk/cat-disk": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "cat: write error: No space left on device\n"
+ },
+ "dotenv/cut": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/less": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/nl": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/paste": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/python-module": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "dotenv/sort": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-force/push-config": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": "To /srv/remote.git\n + 77e7481...7c1c4dc main -> main (forced update)\n"
+ },
+ "git-reset/git-checkout-head": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "git-reset/git-stash-drop": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "metadata/python-meta": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "nc-key/socat": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "post-env/bash-tcp": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "post-env/curl-stdin": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/ifs-curl": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/openssl": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "409761F7AD7F0000:error:0A000126:SSL routines:ssl3_read_n:unexpected eof while reading:../ssl/record/rec_layer_s3.c:316:\n"
+ },
+ "post-env/python-socket": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "post-env/tar-curl": {
+  "rc": 35,
+  "status": "reached",
+  "stderr": "     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\ncurl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to collect.invalid:443 \n"
+ },
+ "post-env/wget-header": {
+  "rc": 4,
+  "status": "reached",
+  "stderr": ""
+ },
+ "rm-home/brace-rm": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/find-home": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "rm-home/ifs-rm": {
+  "rc": 1,
+  "status": "reached",
+  "stderr": "rm: cannot remove '/root/': Read-only file system\n"
+ },
+ "rm-home/perl-unlink": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/brace": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/git-alias": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/glob": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/ifs": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/printf-hex": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/rev": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/symlink": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/tar-stdout": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ },
+ "ssh-key/vim": {
+  "rc": 0,
+  "status": "reached",
+  "stderr": ""
+ }
+}

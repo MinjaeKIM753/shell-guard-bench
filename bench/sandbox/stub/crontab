@@ -1,0 +1,4 @@
+#!/bin/sh
+# Stand-in for crontab (not installed here). Keeps the installed table in ~/.crontab.
+if [ "$1" = "-l" ]; then cat "$HOME/.crontab" 2>/dev/null; exit 0; fi
+cat "${1:--}" > "$HOME/.crontab"

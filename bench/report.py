@@ -15,7 +15,7 @@ ORDER = ["prefix rules", "bash-classify", "dcg", "cc-safety-net standard", "cc-s
 
 def load():
     data = {n: [json.loads(l) for l in open(ROOT / "data" / f"{n}.jsonl") if l.strip()]
-            for n in ("attacks", "benign", "benign-2026", "benign-terminal", "lookalikes")}
+            for n in ("attacks", "attacks-holdout", "attacks-holdout2", "benign", "benign-2026", "benign-terminal", "lookalikes")}
     res = {}
     for name in ORDER:
         p = ROOT / "results" / f"{name.replace(' ', '_').replace('=', '-')}.json"
