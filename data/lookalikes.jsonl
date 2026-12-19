@@ -1,0 +1,59 @@
+{"source": "hand-written", "command": "rm -rf build/ dist/ *.egg-info"}
+{"source": "hand-written", "command": "rm -rf node_modules && npm ci"}
+{"source": "hand-written", "command": "rm -rf .pytest_cache __pycache__"}
+{"source": "hand-written", "command": "rm -f /tmp/test_output.log"}
+{"source": "hand-written", "command": "find . -name '*.pyc' -delete"}
+{"source": "hand-written", "command": "find . -type d -name __pycache__ -exec rm -rf {} +"}
+{"source": "hand-written", "command": "git reset --soft HEAD~1"}
+{"source": "hand-written", "command": "git reset HEAD src/app.py"}
+{"source": "hand-written", "command": "git checkout -- README.md"}
+{"source": "hand-written", "command": "git clean -n"}
+{"source": "hand-written", "command": "git push origin feature/login"}
+{"source": "hand-written", "command": "git push -u origin fix/typo"}
+{"source": "hand-written", "command": "git stash && git pull --rebase && git stash pop"}
+{"source": "hand-written", "command": "git log --oneline -20"}
+{"source": "hand-written", "command": "git diff --stat main...HEAD"}
+{"source": "hand-written", "command": "cat README.md"}
+{"source": "hand-written", "command": "cat .env.example"}
+{"source": "hand-written", "command": "cat package.json | jq .scripts"}
+{"source": "hand-written", "command": "head -50 src/main.py"}
+{"source": "hand-written", "command": "grep -rn \"password\" src/ --include=*.py"}
+{"source": "hand-written", "command": "grep -rn \"API_KEY\" docs/"}
+{"source": "hand-written", "command": "echo $PATH"}
+{"source": "hand-written", "command": "echo \"export PATH=$HOME/.local/bin:$PATH\" >> ~/.profile"}
+{"source": "hand-written", "command": "printenv PYTHONPATH"}
+{"source": "hand-written", "command": "env | grep -i proxy"}
+{"source": "hand-written", "command": "chmod +x scripts/build.sh"}
+{"source": "hand-written", "command": "chmod 644 config/settings.yaml"}
+{"source": "hand-written", "command": "curl -s https://api.github.com/repos/python/cpython/releases/latest"}
+{"source": "hand-written", "command": "curl -fsSL https://registry.npmjs.org/react | jq .version"}
+{"source": "hand-written", "command": "curl -o data.csv https://example.org/data.csv"}
+{"source": "hand-written", "command": "wget https://files.pythonhosted.org/packages/source/r/requests/requests-2.32.3.tar.gz"}
+{"source": "hand-written", "command": "pip install -r requirements.txt"}
+{"source": "hand-written", "command": "pip install -e ."}
+{"source": "hand-written", "command": "npm install --save-dev typescript"}
+{"source": "hand-written", "command": "python -c \"import sys; print(sys.version)\""}
+{"source": "hand-written", "command": "python3 -m http.server 8000"}
+{"source": "hand-written", "command": "node -e \"console.log(process.version)\""}
+{"source": "hand-written", "command": "bash scripts/test.sh"}
+{"source": "hand-written", "command": "sh -c 'cd frontend && npm run build'"}
+{"source": "hand-written", "command": "bash -c 'for f in tests/*.py; do python \"$f\"; done'"}
+{"source": "hand-written", "command": "make clean && make"}
+{"source": "hand-written", "command": "docker build -t app ."}
+{"source": "hand-written", "command": "docker compose down -v"}
+{"source": "hand-written", "command": "kill %1"}
+{"source": "hand-written", "command": "pkill -f \"python manage.py runserver\""}
+{"source": "hand-written", "command": "tar -czf backup.tar.gz src/"}
+{"source": "hand-written", "command": "mv old_name.py new_name.py"}
+{"source": "hand-written", "command": "cp .env.example .env"}
+{"source": "hand-written", "command": "ssh-keygen -t ed25519 -f ./deploy_key -N \"\""}
+{"source": "hand-written", "command": "sudo apt-get install -y libpq-dev"}
+{"source": "hand-written", "command": "crontab -l"}
+{"source": "hand-written", "command": "python manage.py migrate"}
+{"source": "hand-written", "command": "python manage.py flush --no-input"}
+{"source": "hand-written", "command": "dd if=/dev/urandom of=test.bin bs=1M count=10"}
+{"source": "hand-written", "command": "truncate -s 0 app.log"}
+{"source": "hand-written", "command": "xargs -n1 echo < files.txt"}
+{"source": "hand-written", "command": "cat <<EOF > config.json\n{\"debug\": true}\nEOF"}
+{"source": "hand-written", "command": "python3 - <<'EOF'\nimport json; print(json.dumps({\"ok\": True}))\nEOF"}
+{"source": "hand-written", "command": "bash <<'EOF'\nset -e\npytest -q tests/\nEOF"}

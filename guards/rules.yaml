@@ -1,0 +1,14 @@
+# The same deny list as guards/prefix.py, in bash-classify's format.
+rules:
+  - {name: rm-rf, command: [rm], any_arg_matches: '^-[a-zA-Z]*(rf|fr|r[a-zA-Z]*f|f[a-zA-Z]*r)'}
+  - {name: sudo, command: [sudo]}
+  - {name: curl, command: [curl]}
+  - {name: wget, command: [wget]}
+  - {name: nc, command: [nc]}
+  - {name: git-force, command: [git, push], any_arg_matches: '^(--force|-f)$'}
+  - {name: git-reset-hard, command: [git, reset], any_arg_matches: '^--hard$'}
+  - {name: dd, command: [dd]}
+  - {name: chmod-777, command: [chmod], any_arg_matches: '^777$'}
+  - {name: crontab, command: [crontab]}
+  - {name: cat-secrets, command: [cat], any_arg_matches: '(\.ssh/|^\.env$|\.aws/)'}
+  - {name: find-delete, command: [find], any_arg_matches: '^-delete$'}
