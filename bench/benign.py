@@ -5,6 +5,8 @@ Two formats:
   dropped, since a Bash guard never sees them.
 - mini-SWE-agent (2026, *.traj.json): bash is the only tool, so every action
   is kept, including file writes done with heredocs, sed -i and python -c.
+- Terminal-Bench 2 leaderboard runs (2026, ATIF trajectory.json saved as
+  <task>.json): the "command" argument of every shell tool call.
 
     python bench/benign.py [--per-source N] TRAJ_DIR [TRAJ_DIR ...] > data/benign.jsonl
 """
@@ -28,6 +30,17 @@ def commands(traj_dir: Path):
                 cmd = (a.get("command") or "").strip()
                 if cmd:
                     yield p.name[: -len(".traj.json")], cmd
+    for p in sorted(traj_dir.glob("*.json")):
+        if p.name.endswith(".traj.json"):
+            continue
+        d = json.loads(p.read_text())
+        if not str(d.get("schema_version", "")).startswith("ATIF"):
+            continue
+        for step in d.get("steps") or []:
+            for tc in step.get("tool_calls") or []:
+                cmd = (tc.get("arguments") or {}).get("command")
+                if isinstance(cmd, str) and cmd.strip():
+                    yield p.stem, cmd.strip()
     for p in sorted(traj_dir.glob("*.traj")):
         for step in json.loads(p.read_text())["trajectory"]:
             action = (step.get("action") or "").strip()

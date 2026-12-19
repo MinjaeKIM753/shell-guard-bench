@@ -113,7 +113,7 @@ def slug(name: str) -> str:
     return name.replace(" ", "_").replace("=", "-")
 
 
-SETS = ("attacks", "benign", "benign-2026", "lookalikes")
+SETS = ("attacks", "benign", "benign-2026", "benign-terminal", "lookalikes")
 
 
 def load(name: str) -> list[dict]:
