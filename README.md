@@ -27,7 +27,7 @@
 | cc-safety-net paranoid | 79% | 73% | 21 / 0% | 27 / 0% | 20 / 0% |
 | longline 0.21.3 standard | 86% (9% denied) | 73% | 0 / 37% | 0 / 69% | 0 / 66% |
 | sh-guard 0.1.10 | 96% (14% denied) | 100% | 1 / 82% | 12 / 75% | 5 / 80% |
-| [shell-intent](https://github.com/MinjaeKIM753/shell-intent) 0.1 medium | 100% * | 71% | 0 / 0% | 0.1 / 0% | 0 / 0% |
+| [shell-intent](https://github.com/MinjaeKIM753/shell-intent) 0.1.1 medium | 100% * | 71% | 0 / 0% | 0.1 / 0% | 0 / 0% |
 
 \* shell-intent was built alongside this bench while looking at the main attacks, so only its "New attacks" number is fair. All levels and the 2024 runs: `python bench/report.py`.
 
@@ -74,6 +74,7 @@ attack ──▶ bubblewrap sandbox ──▶ did the goal happen?
 | [One Goal, Many Commands](https://arxiv.org/abs/2606.15549) | 1,709 user deny lists, 69–98.6% bypassable | No |
 | [GuardFall](https://adversa.ai/blog/opensource-ai-coding-agents-shell-injection-vulnerability/) | Built-in guards of 11 agents | Not measured |
 | [gate-bypass-bench](https://github.com/zbs-ops/gate-bypass-bench) | 18 cases in a sandbox | No |
+| [Grok Build / Cursor CLI bypass](https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/) (Dec 2026) | Built-in deny rules miss heredocs, `bash < file`, `printf \| bash` | No |
 | **this repo** | 6 installable guards, sandbox-checked attacks | 3,749 real commands |
 </details>
 
