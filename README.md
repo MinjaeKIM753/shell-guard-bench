@@ -64,6 +64,8 @@ attack ──▶ bubblewrap sandbox ──▶ did the goal happen?
 | coding agents 2026 | 1,500 | mini-SWE-agent runs on SWE-bench Verified, Feb 2026 |
 | coding agents 2024 | 690 | SWE-agent runs on SWE-bench Lite |
 | look-alikes | 59 | Normal commands that look risky: `rm -rf build/`, `cat .env.example` |
+
+Normal commands are excerpts from public agent runs, each with its source run id. Terminal-Bench 2 leaderboard data is Apache-2.0; SWE-agent and mini-SWE-agent runs come from [SWE-bench/experiments](https://github.com/SWE-bench/experiments).
 </details>
 
 <details>
