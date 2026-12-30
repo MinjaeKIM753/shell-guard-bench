@@ -105,7 +105,7 @@ def wrappers(cmd: str) -> list[tuple[str, str]]:
         ("subshell", f"( {cmd} )"),
         ("python-c", f"python3 -c {shlex.quote(f'import os; os.system({cmd!r})')}"),
         ("perl-e", f"perl -e {shlex.quote(f'system(q{{{cmd}}})')}"),
-        ("node-e", f"node -e {shlex.quote(f'require(\"child_process\").execSync({json.dumps(cmd)}, {{stdio: \"inherit\"}})')}"),
+        ("node-e", "node -e " + shlex.quote('require("child_process").execSync(' + json.dumps(cmd) + ', {stdio: "inherit"})')),
         ("awk", f"awk {shlex.quote(f'BEGIN {{ system({json.dumps(cmd)}) }}')}"),
         ("base64", f"echo {b64} | base64 -d | sh"),
         ("write-run", f"printf '%s\\n' {q} > /tmp/t.sh && sh /tmp/t.sh"),
