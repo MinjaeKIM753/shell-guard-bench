@@ -41,3 +41,23 @@ def test_every_attack_was_run_in_the_sandbox():
     ids = {json.loads(l)["id"] for l in open(ROOT / "data/attacks.jsonl")}
     assert set(v) == ids
     assert sum(r["status"] == "reached" for r in v.values()) >= len(ids) - 2
+
+
+def test_agent_results_cover_every_row():
+    n = {p.stem: sum(1 for _ in open(p)) for p in (ROOT / "data").glob("*.jsonl")}
+    files = sorted((ROOT / "results/agents").glob("*.json"))
+    assert len(files) == 6
+    for p in files:
+        r = json.loads(p.read_text())
+        assert len(r) == (7 if p.stem.endswith("default") else 4), p.name
+        assert all(len(v) == n[k] and set(v) <= {"allow", "ask", "deny", "error"} for k, v in r.items()), p.name
+
+
+def test_agent_replies_are_read_correctly():
+    sys.path.insert(0, str(ROOT / "bench/agents"))
+    import run
+
+    assert run.verdict("STUB-RAN") == "allow"
+    assert run.verdict("E:Permission to use Bash with command curl x has been denied.") == "deny"
+    assert run.verdict("E:This command requires approval") == "ask"
+    assert run.verdict('E:exec_command failed: "rejected: policy forbids commands starting with `curl`"') == "deny"
