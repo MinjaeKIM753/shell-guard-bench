@@ -1,7 +1,7 @@
 # shell-guard-bench
 
 <p align="center">
-  <img src="header.png" alt="shell-guard-bench" width="640">
+  <img src="header.png" alt="shell-guard-bench: 636 attacks and 3,749 normal agent commands run against shell guards. With the same deny list, hidden attacks still ran 50% of the time in Claude Code, 90% in Codex CLI (OS sandbox off) and 45% in Gemini CLI." width="820">
 </p>
 
 <p align="center">Guards for AI coding agents check each shell command and answer <b>allow</b>, <b>ask</b> or <b>deny</b>.<br>How many risky commands do they stop, and how often do they get in the way of normal work?</p>
